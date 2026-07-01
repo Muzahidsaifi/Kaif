@@ -1,0 +1,6 @@
+{
+  "name": "Rao Properties",
+  "description": "Premium luxury and modern 3D real estate platform for Rao Properties in Garhmukteshwar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
